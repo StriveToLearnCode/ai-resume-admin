@@ -1,0 +1,85 @@
+{
+  "kind": "collectionType",
+  "collectionName": "user_resumes",
+  "info": {
+    "singularName": "user-resume",
+    "pluralName": "user-resumes",
+    "displayName": "User Resume"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "userEmail": {
+      "type": "email"
+    },
+    "resumeId": {
+      "type": "string"
+    },
+    "userName": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "selfEvaluation": {
+      "type": "text"
+    },
+    "blog": {
+      "type": "string"
+    },
+    "github": {
+      "type": "string"
+    },
+    "experience": {
+      "type": "component",
+      "component": "experience.experience",
+      "repeatable": true
+    },
+    "projectExperience": {
+      "type": "component",
+      "component": "project-experience.project-experience",
+      "repeatable": true
+    },
+    "skills": {
+      "type": "component",
+      "component": "skills.skills",
+      "repeatable": true
+    },
+    "themeColor": {
+      "type": "string"
+    },
+    "education": {
+      "type": "component",
+      "component": "education.education",
+      "repeatable": true
+    },
+    "modules": {
+      "type": "component",
+      "component": "modules.modules",
+      "repeatable": true
+    },
+    "template": {
+      "type": "string"
+    },
+    "options": {
+      "type": "component",
+      "component": "options.options",
+      "repeatable": true
+    },
+    "position": {
+      "type": "string"
+    }
+  }
+}

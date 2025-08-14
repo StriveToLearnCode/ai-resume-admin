@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_awards_awards",
+  "info": {
+    "displayName": "awards",
+    "icon": "database"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "prize": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

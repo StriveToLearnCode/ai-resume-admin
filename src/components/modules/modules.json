@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_modules_modules",
+  "info": {
+    "displayName": "modules",
+    "icon": "chartPie"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string"
+    },
+    "order": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

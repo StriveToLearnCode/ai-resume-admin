@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_experience_experiences",
+  "info": {
+    "displayName": "experience",
+    "icon": "calendar"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "companyName": {
+      "type": "string"
+    },
+    "startDate": {
+      "type": "string"
+    },
+    "endDate": {
+      "type": "string"
+    },
+    "currentlyWorking": {
+      "type": "boolean"
+    },
+    "details": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

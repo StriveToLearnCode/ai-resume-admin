@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_options_options",
+  "info": {
+    "displayName": "options",
+    "icon": "hashtag"
+  },
+  "options": {},
+  "attributes": {
+    "fontFamily": {
+      "type": "string"
+    },
+    "lineHeight": {
+      "type": "decimal"
+    },
+    "padding": {
+      "type": "integer"
+    },
+    "baseFontSize": {
+      "type": "integer"
+    },
+    "TitleFontSize": {
+      "type": "integer"
+    },
+    "SubTitleFontSize": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}
