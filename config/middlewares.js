@@ -1,3 +1,5 @@
+const path = require('path');
+const fs = require('fs');
 module.exports = [
   'strapi::logger',
   'strapi::errors',
@@ -19,4 +21,11 @@ module.exports = [
   'strapi::session',
   'strapi::favicon',
   'strapi::public',
+  async (ctx, next) => {
+    await next();
+    if (ctx.status === 404 && ctx.method === 'GET') {
+      ctx.type = 'html';
+      ctx.body = fs.createReadStream(path.resolve(__dirname, '../public/index.html'));
+    }
+  }
 ];

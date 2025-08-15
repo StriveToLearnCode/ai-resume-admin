@@ -1,0 +1,1 @@
+import{j as t}from"./tiptap-DWn0ABWe.js";import{S as e}from"./index-CrvgF0Yw.js";import"./react-gfn3NV9j.js";import"./pdf-BTjiHi95.js";function m(){return t.jsx("div",{className:"flex justify-center mt-30 items-center",children:t.jsx(e,{})})}export{m as default};
